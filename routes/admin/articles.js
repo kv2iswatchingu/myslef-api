@@ -6,8 +6,6 @@ const { NotFoundError,sucessResponse,failureResponse } =  require('../../utils/r
 const article = require('../../models/article');
 
 
-
-
 router.get('/:id',async function(req, res, next) {
     try{
         const article = await getArticle(req);
@@ -84,4 +82,3 @@ async function getArticle(req) {
 }
 
 module.exports = router;
-

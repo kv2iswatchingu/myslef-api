@@ -6,9 +6,6 @@ const logger = require('morgan');
 const indexRouter = require('./routes/index');
 
 const adArticlesRouter = require('./routes/admin/articles');
-//const dynamicRouter = require('./routes/dynamic/dynamic');
-//const tokenRouter = require('./routes/token/token');
-//const usersRouter = require('./routes/users');
 
 
 const app = express();
@@ -23,6 +20,9 @@ app.use((req, res, next) => {
 })
 
 
+
+
+
 // view engine setup
 app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'jade');
@@ -34,10 +34,8 @@ app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
 app.use('/', indexRouter);
-//app.use('/users', usersRouter);
 app.use('/admin/articles', adArticlesRouter);
-//app.use('/login', tokenRouter);
-//app.use('/dynamic', dynamicRouter);
+
 
 module.exports = app;
 

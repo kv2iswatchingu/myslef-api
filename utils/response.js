@@ -14,6 +14,7 @@ function sucessResponse(res, message, data, code) {
     })
 }
 
+
 function failureResponse(res, error) {
     if(error.name == 'SequelizeValidationError'){
         const errors = error.errors.map(item => item.message);
@@ -43,3 +44,11 @@ module.exports = {
     sucessResponse,
     failureResponse
 }  
+
+
+
+
+// Date.prototype.format() = function () {
+//     return `${this.year}-${this.month}-${this.day}`;
+// }
+
